@@ -1,0 +1,23 @@
+.box-1{
+ color: red;
+ background-color: black;
+ outline: 10px solid blue;
+margin: 10px;
+padding-left: 20px;
+}
+.box-2{
+     color: blue;
+ background-color: pink;
+ border-radius:10%;
+outline: 20px solid yellow;
+margin:20px;
+padding-left:30px;
+}
+.box-3{
+     color: green;
+ background-color: gold;
+ border-radius:13%;
+outline: 30px solid darkblue;
+margin: 30px;
+padding-left: 40px;
+}
